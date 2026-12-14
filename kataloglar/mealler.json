@@ -1,0 +1,82 @@
+{
+  "books": [
+    {
+      "id": "51a0d7e72329759225f5",
+      "name": "Elmalılı Hamdi Yazır",
+      "localName": "Elmalılı Hamdi Yazır [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/51a0d7e72329759225f5.json.gz",
+      "sha256": "0b938a10b01ade05868494b934e98bdbab2d77ff49a928cbc23dd46efa6d4ff5",
+      "bytes": 402521,
+      "version": 1,
+      "source": "https://api.alquran.cloud/v1/quran/tr.yazir",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    },
+    {
+      "id": "4d55c8c8afc3f2c92b70",
+      "name": "Ali Fikri Yavuz",
+      "localName": "tur-alifikriyavuz [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/4d55c8c8afc3f2c92b70.json.gz",
+      "sha256": "179b0666b6d0a14f20d733b678d10971541dc56f7fe1f8167748081fc0c690d7",
+      "bytes": 506939,
+      "version": 1,
+      "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/tur-alifikriyavuz.json",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    },
+    {
+      "id": "48d3772e4cecb8586a19",
+      "name": "Celal Yıldırım",
+      "localName": "tur-celalyldrm [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/48d3772e4cecb8586a19.json.gz",
+      "sha256": "6110b29597db71a5da5cb564d85ba7bc828cc6b3fb541d9f5836e7950525b88d",
+      "bytes": 453481,
+      "version": 1,
+      "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/tur-celalyldrm.json",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    },
+    {
+      "id": "f75a483ff208727b581c",
+      "name": "Diyanet İşleri",
+      "localName": "tur-diyanetisleri1 [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/f75a483ff208727b581c.json.gz",
+      "sha256": "5ac7ed2c2943327f457bb7152f6d0b497f183f880b28a221e7011e3664b9ffe0",
+      "bytes": 387935,
+      "version": 1,
+      "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/tur-diyanetisleri1.json",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    },
+    {
+      "id": "44d54f67059a48e5e9a7",
+      "name": "Elmalılı Hamdi Yazır(Sadeleştirilmiş)",
+      "localName": "tur-elmallsadelesti [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/44d54f67059a48e5e9a7.json.gz",
+      "sha256": "bc62af35aa7e538e7d4a7719d1e08fb7d8d1c34f16b124c6af8b20fe2f90ba2c",
+      "bytes": 393076,
+      "version": 1,
+      "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/tur-elmallsadelesti.json",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    },
+    {
+      "id": "d6fdea3bd97956004d03",
+      "name": "Hasan Basri Çantay",
+      "localName": "tur-hasanbasricanta [harici]",
+      "language": "Türkçe",
+      "url": "https://raw.githubusercontent.com/securityxtr-netizen/kurankitaplik/main/kitaplar/mealler/d6fdea3bd97956004d03.json.gz",
+      "sha256": "ba8be59bfa81e95269ff98ddc11e8fac19870d2dda327903ed5b940e32adcdd0",
+      "bytes": 474472,
+      "version": 1,
+      "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/tur-hasanbasricanta.json",
+      "license": "Doğrulanmadı",
+      "records": 6236
+    }
+  ]
+}
